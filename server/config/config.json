@@ -1,0 +1,14 @@
+{
+  "development": {
+    "url": "postgres://postgres:postgres@127.0.0.1:5433/indexer_db",
+    "dialect": "postgres"
+  },
+  "test": {
+    "url": "postgres://postgres:postgres@127.0.0.1:5433/indexer_db_test",
+    "dialect": "postgres"
+  },
+  "production": {
+    "use_env_variable": "DB_URI",
+    "dialect": "postgres"
+  }
+}

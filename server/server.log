@@ -1,0 +1,146 @@
+
+> server@1.0.0 dev
+> nodemon --exec ts-node src/server.ts
+
+[33m[nodemon] 3.1.11[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: ts,json[39m
+[32m[nodemon] starting `ts-node src/server.ts`[39m
+[dotenv@17.2.3] injecting env (4) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+[dotenv@17.2.3] injecting env (0) from .env -- tip: 📡 add observability to secrets: https://dotenvx.com/ops
+[32minfo[39m: Database connected successfully. {"timestamp":"2026-01-19T05:23:41.977Z"}
+[32minfo[39m: [ETH] Indexer started. {"timestamp":"2026-01-19T05:23:42.153Z"}
+[32minfo[39m: [BTC] Indexer started. {"timestamp":"2026-01-19T05:23:42.155Z"}
+[32minfo[39m: Server running on port 5000 (0.0.0.0) {"timestamp":"2026-01-19T05:23:42.159Z"}
+[32minfo[39m: [ETH] Syncing block 24266688 / 24266703 {"timestamp":"2026-01-19T05:23:42.418Z"}
+[32minfo[39m: [BTC] Syncing block 932885 / 932885 {"timestamp":"2026-01-19T05:23:43.080Z"}
+[32minfo[39m: [ETH] Imported block 24266688 with 116 txs in 106ms. {"timestamp":"2026-01-19T05:23:43.881Z"}
+[BTC] Fetched 3170 txids for block 932885
+[BTC] Fetching details for 25 txs
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=ETH {"timestamp":"2026-01-19T05:23:50.243Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=BTC {"timestamp":"2026-01-19T05:23:51.363Z"}
+[32minfo[39m: [ETH] Syncing block 24266689 / 24266704 {"timestamp":"2026-01-19T05:23:54.020Z"}
+[32minfo[39m: [ETH] Imported block 24266689 with 306 txs in 213ms. {"timestamp":"2026-01-19T05:23:54.742Z"}
+[32minfo[39m: GET /api/blocks?limit=1 {"timestamp":"2026-01-19T05:23:57.488Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=ETH {"timestamp":"2026-01-19T05:24:00.242Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=BTC {"timestamp":"2026-01-19T05:24:01.363Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0 {"timestamp":"2026-01-19T05:24:03.506Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=ETH {"timestamp":"2026-01-19T05:24:03.509Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0 {"timestamp":"2026-01-19T05:24:03.511Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0 {"timestamp":"2026-01-19T05:24:03.519Z"}
+[32minfo[39m: [ETH] Syncing block 24266690 / 24266705 {"timestamp":"2026-01-19T05:24:04.889Z"}
+[32minfo[39m: [ETH] Imported block 24266690 with 329 txs in 221ms. {"timestamp":"2026-01-19T05:24:05.583Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0 {"timestamp":"2026-01-19T05:24:09.359Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=ETH {"timestamp":"2026-01-19T05:24:09.364Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0 {"timestamp":"2026-01-19T05:24:09.366Z"}
+[32minfo[39m: [BTC] Imported block 932885 with 25 txs in 14ms. {"timestamp":"2026-01-19T05:24:09.903Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=ETH {"timestamp":"2026-01-19T05:24:10.241Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=BTC {"timestamp":"2026-01-19T05:24:11.363Z"}
+[32minfo[39m: [ETH] Syncing block 24266691 / 24266706 {"timestamp":"2026-01-19T05:24:15.701Z"}
+[32minfo[39m: [ETH] Imported block 24266691 with 445 txs in 391ms. {"timestamp":"2026-01-19T05:24:16.680Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0 {"timestamp":"2026-01-19T05:24:19.360Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=ETH {"timestamp":"2026-01-19T05:24:19.364Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0 {"timestamp":"2026-01-19T05:24:19.369Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=ETH {"timestamp":"2026-01-19T05:24:20.241Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=BTC {"timestamp":"2026-01-19T05:24:21.363Z"}
+[32minfo[39m: [ETH] Syncing block 24266692 / 24266707 {"timestamp":"2026-01-19T05:24:26.818Z"}
+[32minfo[39m: [ETH] Imported block 24266692 with 224 txs in 155ms. {"timestamp":"2026-01-19T05:24:27.424Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0 {"timestamp":"2026-01-19T05:24:29.359Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0 {"timestamp":"2026-01-19T05:24:29.364Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=ETH {"timestamp":"2026-01-19T05:24:29.366Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=ETH {"timestamp":"2026-01-19T05:24:30.241Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=BTC {"timestamp":"2026-01-19T05:24:31.363Z"}
+[32minfo[39m: [ETH] Syncing block 24266693 / 24266708 {"timestamp":"2026-01-19T05:24:37.541Z"}
+[32minfo[39m: [ETH] Imported block 24266693 with 355 txs in 264ms. {"timestamp":"2026-01-19T05:24:38.458Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0 {"timestamp":"2026-01-19T05:24:39.361Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=ETH {"timestamp":"2026-01-19T05:24:39.365Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0 {"timestamp":"2026-01-19T05:24:39.372Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=ETH {"timestamp":"2026-01-19T05:24:40.241Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=BTC {"timestamp":"2026-01-19T05:24:41.364Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=ETH {"timestamp":"2026-01-19T05:24:43.885Z"}
+[32minfo[39m: [ETH] Syncing block 24266694 / 24266709 {"timestamp":"2026-01-19T05:24:48.588Z"}
+[32minfo[39m: [ETH] Imported block 24266694 with 94 txs in 55ms. {"timestamp":"2026-01-19T05:24:49.003Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0 {"timestamp":"2026-01-19T05:24:49.359Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0 {"timestamp":"2026-01-19T05:24:49.364Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=ETH {"timestamp":"2026-01-19T05:24:49.365Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=ETH {"timestamp":"2026-01-19T05:24:50.243Z"}
+[32minfo[39m: [ETH] Syncing block 24266695 / 24266709 {"timestamp":"2026-01-19T05:24:59.133Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0 {"timestamp":"2026-01-19T05:24:59.359Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0 {"timestamp":"2026-01-19T05:24:59.362Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=ETH {"timestamp":"2026-01-19T05:24:59.364Z"}
+[32minfo[39m: [ETH] Imported block 24266695 with 491 txs in 311ms. {"timestamp":"2026-01-19T05:25:00.056Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=ETH {"timestamp":"2026-01-19T05:25:00.241Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0 {"timestamp":"2026-01-19T05:25:03.556Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0 {"timestamp":"2026-01-19T05:25:09.359Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0 {"timestamp":"2026-01-19T05:25:09.362Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=ETH {"timestamp":"2026-01-19T05:25:09.364Z"}
+[32minfo[39m: [ETH] Syncing block 24266696 / 24266710 {"timestamp":"2026-01-19T05:25:10.183Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=ETH {"timestamp":"2026-01-19T05:25:10.241Z"}
+[32minfo[39m: [ETH] Imported block 24266696 with 323 txs in 248ms. {"timestamp":"2026-01-19T05:25:10.909Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0 {"timestamp":"2026-01-19T05:25:19.360Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=ETH {"timestamp":"2026-01-19T05:25:19.368Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0 {"timestamp":"2026-01-19T05:25:19.371Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=ETH {"timestamp":"2026-01-19T05:25:20.242Z"}
+[32minfo[39m: [ETH] Syncing block 24266697 / 24266711 {"timestamp":"2026-01-19T05:25:21.057Z"}
+[32minfo[39m: [ETH] Imported block 24266697 with 467 txs in 412ms. {"timestamp":"2026-01-19T05:25:21.979Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0 {"timestamp":"2026-01-19T05:25:29.359Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0 {"timestamp":"2026-01-19T05:25:29.363Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=ETH {"timestamp":"2026-01-19T05:25:29.365Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=ETH {"timestamp":"2026-01-19T05:25:30.241Z"}
+[32minfo[39m: [ETH] Syncing block 24266698 / 24266712 {"timestamp":"2026-01-19T05:25:32.116Z"}
+[32minfo[39m: [ETH] Imported block 24266698 with 93 txs in 84ms. {"timestamp":"2026-01-19T05:25:32.562Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0 {"timestamp":"2026-01-19T05:25:39.359Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0 {"timestamp":"2026-01-19T05:25:39.365Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=ETH {"timestamp":"2026-01-19T05:25:39.367Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=ETH {"timestamp":"2026-01-19T05:25:40.242Z"}
+[32minfo[39m: [ETH] Syncing block 24266699 / 24266713 {"timestamp":"2026-01-19T05:25:42.705Z"}
+[32minfo[39m: [ETH] Imported block 24266699 with 508 txs in 657ms. {"timestamp":"2026-01-19T05:25:43.970Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0 {"timestamp":"2026-01-19T05:25:49.360Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=ETH {"timestamp":"2026-01-19T05:25:49.365Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0 {"timestamp":"2026-01-19T05:25:49.369Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=ETH {"timestamp":"2026-01-19T05:25:50.241Z"}
+[32minfo[39m: [ETH] Syncing block 24266700 / 24266714 {"timestamp":"2026-01-19T05:25:54.104Z"}
+[32minfo[39m: [ETH] Imported block 24266700 with 269 txs in 257ms. {"timestamp":"2026-01-19T05:25:54.741Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0 {"timestamp":"2026-01-19T05:25:59.359Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=ETH {"timestamp":"2026-01-19T05:25:59.365Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0 {"timestamp":"2026-01-19T05:25:59.366Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0&chain=ETH {"timestamp":"2026-01-19T05:26:00.241Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0 {"timestamp":"2026-01-19T05:26:03.505Z"}
+[32minfo[39m: [ETH] Syncing block 24266701 / 24266715 {"timestamp":"2026-01-19T05:26:04.868Z"}
+[32minfo[39m: [ETH] Imported block 24266701 with 416 txs in 381ms. {"timestamp":"2026-01-19T05:26:05.779Z"}
+[32minfo[39m: [BTC] Syncing block 932886 / 932886 {"timestamp":"2026-01-19T05:26:13.419Z"}
+[32minfo[39m: [ETH] Syncing block 24266702 / 24266716 {"timestamp":"2026-01-19T05:26:15.900Z"}
+[BTC] Fetched 637 txids for block 932886
+[BTC] Fetching details for 25 txs
+[32minfo[39m: [ETH] Imported block 24266702 with 354 txs in 261ms. {"timestamp":"2026-01-19T05:26:16.551Z"}
+[32minfo[39m: [ETH] Syncing block 24266703 / 24266717 {"timestamp":"2026-01-19T05:26:26.701Z"}
+[32minfo[39m: [ETH] Imported block 24266703 with 320 txs in 242ms. {"timestamp":"2026-01-19T05:26:27.467Z"}
+[32minfo[39m: [ETH] Syncing block 24266704 / 24266718 {"timestamp":"2026-01-19T05:26:37.615Z"}
+[32minfo[39m: [ETH] Imported block 24266704 with 113 txs in 79ms. {"timestamp":"2026-01-19T05:26:38.096Z"}
+[32minfo[39m: [BTC] Imported block 932886 with 25 txs in 12ms. {"timestamp":"2026-01-19T05:26:38.158Z"}
+[32minfo[39m: [ETH] Syncing block 24266705 / 24266718 {"timestamp":"2026-01-19T05:26:48.225Z"}
+[32minfo[39m: [ETH] Imported block 24266705 with 384 txs in 409ms. {"timestamp":"2026-01-19T05:26:49.228Z"}
+[32minfo[39m: GET /api/blocks?limit=1 {"timestamp":"2026-01-19T05:26:49.351Z"}
+[32minfo[39m: GET /favicon.ico {"timestamp":"2026-01-19T05:26:49.397Z"}
+[32minfo[39m: [ETH] Syncing block 24266706 / 24266719 {"timestamp":"2026-01-19T05:26:59.378Z"}
+[32minfo[39m: [ETH] Imported block 24266706 with 334 txs in 339ms. {"timestamp":"2026-01-19T05:27:00.266Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0 {"timestamp":"2026-01-19T05:27:03.506Z"}
+[32minfo[39m: [ETH] Syncing block 24266707 / 24266720 {"timestamp":"2026-01-19T05:27:10.414Z"}
+[32minfo[39m: [ETH] Imported block 24266707 with 51 txs in 48ms. {"timestamp":"2026-01-19T05:27:10.835Z"}
+[32minfo[39m: [ETH] Syncing block 24266708 / 24266721 {"timestamp":"2026-01-19T05:27:20.972Z"}
+[32minfo[39m: [ETH] Imported block 24266708 with 613 txs in 397ms. {"timestamp":"2026-01-19T05:27:22.131Z"}
+[32minfo[39m: [ETH] Syncing block 24266709 / 24266722 {"timestamp":"2026-01-19T05:27:32.249Z"}
+[32minfo[39m: [ETH] Imported block 24266709 with 104 txs in 63ms. {"timestamp":"2026-01-19T05:27:32.766Z"}
+[32minfo[39m: [ETH] Syncing block 24266710 / 24266723 {"timestamp":"2026-01-19T05:27:42.926Z"}
+[32minfo[39m: [ETH] Imported block 24266710 with 354 txs in 255ms. {"timestamp":"2026-01-19T05:27:44.038Z"}
+[32minfo[39m: GET / {"timestamp":"2026-01-19T05:27:47.188Z"}
+[32minfo[39m: [ETH] Syncing block 24266711 / 24266724 {"timestamp":"2026-01-19T05:27:54.176Z"}
+[32minfo[39m: [ETH] Imported block 24266711 with 241 txs in 175ms. {"timestamp":"2026-01-19T05:27:54.850Z"}
+[32minfo[39m: GET /api/blocks?limit=9&offset=0 {"timestamp":"2026-01-19T05:28:03.509Z"}
+[32minfo[39m: [ETH] Syncing block 24266712 / 24266725 {"timestamp":"2026-01-19T05:28:04.975Z"}
+[32minfo[39m: [ETH] Imported block 24266712 with 272 txs in 215ms. {"timestamp":"2026-01-19T05:28:05.579Z"}
+[32minfo[39m: [ETH] Syncing block 24266713 / 24266726 {"timestamp":"2026-01-19T05:28:15.716Z"}
+[32minfo[39m: [ETH] Imported block 24266713 with 500 txs in 312ms. {"timestamp":"2026-01-19T05:28:16.608Z"}
+[32minfo[39m: [ETH] Syncing block 24266714 / 24266727 {"timestamp":"2026-01-19T05:28:26.751Z"}
+[32minfo[39m: [ETH] Imported block 24266714 with 252 txs in 153ms. {"timestamp":"2026-01-19T05:28:27.261Z"}
